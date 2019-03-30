@@ -1,0 +1,4 @@
+What we achieved was a simple tool, that enables our users to access Habitica on the fly without having to check the website all the time.
+When we first started the project all we had in mind was a simple tool to support the user with his/her status
+and the ability to buy items in the in-game store. He/She should be able to access their status from their phone and be able to buy for an example a potion.  
+After further development and reconsideration, we discovered that these features weren't really what we had in mind for our project. The ability to access the status is nice to have but to buy items in the store is unnecessary and too clunky to use in a dialogue system. 
