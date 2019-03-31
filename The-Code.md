@@ -20,6 +20,8 @@ This class enables the request to the website. The class has two different modes
 Analogously the "send" request is evaluated and a response is formulated.  
 
 ## The Grammar
+Our grammar offers a variety of different sentences and expressions that the dialogue system can comprehend and evaluate. The dynamic grammar offers a flexible way to implement new expressions and gives a nice framwork to store information inside the variables, for example when asking for a specific task. These variables are then evaluated inside the plugin.
+ 
 ## Technical issues
 
 While working on the add on of Habitica for DialogOS we encountered the issue which programming language we should use. At first, we focused on using Python, as this is the language in which we are the most proficient. But as we decided to implement our Habitica idea as a plugin and not as a client we realized that Java would provide fewer difficulties for us. As the main program, DialogOS, is programmed in Java, pure programming in Python wouldn't be possible and thus we would have needed to work with Jython. However, as we heard from the other teams which kind of difficulties they have faced while using it (little library support, bugs, ...) we thought that with Java we could have a little less stress as we than could avoid these conflicts.
