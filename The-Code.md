@@ -20,7 +20,7 @@ This class enables the request to the website. The class has two different modes
 Analogously the "send" request is evaluated and a response is formulated.  
 
 ## The Grammar
-Our grammar offers a variety of different sentences and expressions that the dialogue system can comprehend and evaluate. The dynamic grammar offers a flexible way to implement new expressions and gives a nice framwork to store information inside the variables, for example when asking for a specific task. These variables are then evaluated inside the plugin.
+Our grammar offers a variety of different sentences and expressions that the dialogue system can comprehend and evaluate. The dynamic grammar offers a flexible way to implement new expressions and gives a nice framework to store information inside the variables, for example when asking for a specific task. These variables are then evaluated inside the plugin.
  
 ## Technical issues
 
