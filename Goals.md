@@ -1,4 +1,7 @@
-What we achieved was a simple tool, that enables our users to access Habitica on the fly without having to check the website all the time.
-When we first started the project all we had in mind was a simple tool to support the user with his/her status
-and the ability to buy items in the in-game store. He/She should be able to access their status from their phone and be able to buy for an example a potion.  
-After further development and reconsideration, we discovered that these features weren't really what we had in mind for our project. The ability to access the status is nice to have but to buy items in the store is unnecessary and too clunky to use in a dialogue system. 
+The goal of this project was to provide a user face where one didn't have the need to work with the visual surface of habitica itself. Most of the time visual user face can be very practical and for the user easy to orient. But in some cases, as it can happen in habitica, these visual surfaces can become cluttered. If one adds many tasks, todo's or habits what one wants to do can get overwhelming. As to provide an alternative to it we thought of integrating a voice interface for it. 
+
+One of its main focuses was to provide an opportunity for the user to check habitica if one is on the go. Like if one has little free time and wants to check which of its tasks could be done within this time frame. 
+
+Also, with a voice interface, one can handle its task without the need of actually focusing its attention solely on the visual interface but to control habitica via its own voice. With this one doesn't need to interrupt the current occupation just to check one's tasks or what still needs to be done.
+
+At first, we thought of a more complicated interface where one would have the ability to buy every equipment, potion or reward from habitica and to do everything that one could also do in the visual interface. But as we put more consideration into the project we refrained from it and started to focus more on the goals set above.
